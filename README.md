@@ -1,115 +1,116 @@
-Student Grade Management System
+Bank Account & ATM Simulation Engine
 
-Task 1 – Java Programming Internship
+1. Project Overview
 
-Project Description
+The Bank Account & ATM Simulation Engine is a Java-based application that simulates basic banking operations through a console-based ATM interface.
 
-The Student Grade Management System is a console-based Java application developed to manage student details and academic marks.
+The project demonstrates Object-Oriented Programming concepts such as encapsulation, inheritance, abstraction, and polymorphism.
 
-This application allows users to add students, record their marks, calculate class average and median, generate individual student report cards, and display all student records.
+2. Objectives
 
-The main aim of this project is to make student grade management simple, organized, and efficient.
+- Create and manage savings and checking accounts.
+- Perform deposits and withdrawals.
+- Calculate interest for savings accounts.
+- Verify customer PINs.
+- Implement overdraft limits for checking accounts.
+- Handle insufficient funds using custom exceptions.
+- Maintain transaction history.
 
-Features
-
-- Add Student: Add new students using their unique Student ID and name.
-- Record Marks: Enter and store marks for different subjects.
-- Calculate Class Average: Calculate the average marks of students.
-- Calculate Class Median: Find the median of student average marks.
-- Generate Report Cards: Display individual student academic details and results.
-- Display All Students: View all registered students in a table format.
-- Input Validation: Prevent invalid marks and incorrect numerical inputs.
-- Duplicate ID Checking: Prevent students from being registered with the same ID.
-
-Technologies Used
+3. Technologies Used
 
 - Programming Language: Java
 - IDE: Visual Studio Code
-- Data Structure: ArrayList
-- Java Libraries:
-  - ArrayList
-  - Collections
-  - Scanner
+- JDK: Java 25
+- Concepts: Object-Oriented Programming
 
-Subjects
+4. Project Structure
 
-The application supports the following subjects:
-
-1. Mathematics
-2. Science
-3. English
-4. Computer
-
-Project Structure
-
-StudentGradeManagement/
+Task2_BankATMSimulation/
 │
-├── Student.java
-│
-├── GradeManager.java
-│
-└── README.md
+├── Account.java
+├── SavingsAccount.java
+├── CheckingAccount.java
+├── Customer.java
+└── ATM.java
 
-How to Run the Project
+5. Features
 
-Step 1: Install Java
+Savings Account
 
-Install the Java Development Kit (JDK) on your computer.
+- Deposit money.
+- Withdraw money.
+- Calculate interest.
+- Display account balance.
 
-Step 2: Open the Project
+Checking Account
 
-Open the project folder in Visual Studio Code.
+- Deposit money.
+- Withdraw money.
+- Overdraft facility.
+- Enforce overdraft limits.
 
-Step 3: Compile the Program
+ATM Operations
 
-Open the terminal and execute:
+- PIN verification.
+- Balance enquiry.
+- Deposit and withdrawal.
+- Account details.
+- Transaction history.
 
-javac Student.java GradeManager.java
+Exception Handling
 
-Step 4: Run the Program
+- Custom InsufficientFundsException.
+- Invalid amount validation.
+- Invalid PIN handling.
+- Input validation.
 
-Execute the following command:
+6. How to Run the Project
 
-java GradeManager
+Step 1: Open the project folder in Visual Studio Code.
 
-Step 5: Use the Application
+Step 2: Open the terminal.
 
-Select the required option from the menu displayed in the terminal.
+Step 3: Compile the Java files:
 
-Main Menu Options
+javac *.java
 
-1. Add Student
-2. Record Student Marks
-3. Calculate Class Average
-4. Calculate Class Median
-5. Generate Student Report Card
-6. Display All Students
-7. Exit
+Step 4: Run the application:
 
-Learning Outcomes
+java ATM
 
-- Understanding Java programming concepts.
-- Using classes and objects.
-- Working with ArrayList to store student records.
-- Understanding methods and constructors.
-- Performing mathematical calculations.
-- Implementing input validation and exception handling.
-- Developing a menu-driven Java application.
+7. Sample Login Credentials
 
-Conclusion
+Account Type| Account Number| PIN
+Savings| SA1001| 1234
+Checking| CA1001| 5678
 
-The Student Grade Management System provides a simple way to manage student information and academic performance.
+These are dummy credentials used for educational testing only.
 
-Through this project, I gained practical knowledge of Java programming, object-oriented programming concepts, data structures, and exception handling.
+8. Testing Results
 
-This project helped me improve my programming skills and understand how to develop a real-world application using Java.
+The following operations were tested:
 
----
+- Savings account login.
+- Checking account login.
+- Deposit and withdrawal operations.
+- Savings interest calculation.
+- Transaction history display.
+- Checking account overdraft facility.
+- Account balance verification.
 
-Project: Student Grade Management System
+The application successfully performed the tested operations.
 
-Internship: Datheon Java Programming Internship
+9. Learning Outcomes
 
-Task: Task 1
+- Understanding Java OOP principles.
+- Implementing inheritance and abstraction.
+- Using custom exception handling.
+- Managing data using Java collections.
+- Developing a menu-driven console application.
+- Understanding basic banking transaction workflows.
 
-Language: Java
+10. Conclusion
+
+The Bank Account & ATM Simulation Engine demonstrates the implementation of basic banking operations using Java and Object-Oriented Programming. It provides a simple console-based environment for managing savings and checking accounts while demonstrating transaction logging, PIN verification, interest calculation, overdraft handling, and exception handling.
+
+Project developed as part of the Datheon Java Programming Internship.
